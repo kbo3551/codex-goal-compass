@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, realpathSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { projectRoot, readGoal, saveGoal } from '../skills/goal-compass/scripts/store.mjs';
+import { projectRoot, readGoal, saveGoal } from '../plugins/codex-goal-compass/skills/goal-compass/scripts/store.mjs';
 
 function workspace(t) {
   const path = realpathSync(mkdtempSync(join(tmpdir(), 'compass-test-')));

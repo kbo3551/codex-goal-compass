@@ -1,0 +1,17 @@
+{
+  "name": "goal-compass",
+  "plugins": [
+    {
+      "name": "codex-goal-compass",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-goal-compass"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    }
+  ]
+}

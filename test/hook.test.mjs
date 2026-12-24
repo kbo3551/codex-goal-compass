@@ -5,10 +5,11 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { saveGoal } from '../skills/goal-compass/scripts/store.mjs';
+import { saveGoal } from '../plugins/codex-goal-compass/skills/goal-compass/scripts/store.mjs';
 
-const hook = fileURLToPath(new URL('../skills/goal-compass/scripts/hook.mjs', import.meta.url));
-const cli = fileURLToPath(new URL('../skills/goal-compass/scripts/compass.mjs', import.meta.url));
+const scripts = new URL('../plugins/codex-goal-compass/skills/goal-compass/scripts/', import.meta.url);
+const hook = fileURLToPath(new URL('hook.mjs', scripts));
+const cli = fileURLToPath(new URL('compass.mjs', scripts));
 
 function fixture(t) {
   const project = mkdtempSync(join(tmpdir(), 'compass-hook-'));

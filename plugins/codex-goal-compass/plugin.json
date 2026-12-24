@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-goal-compass",
+  "version": "0.1.0",
+  "description": "Save a project objective and assess whether proposed work is in scope."
+}
